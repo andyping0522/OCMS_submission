@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+
+# VS / Rider IDE
+.vs/
+.idea/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User secrets
+secrets.json
+
+# Keep the local SQLite database
+!data/
+!data/*.db
